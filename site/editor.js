@@ -162,9 +162,7 @@ let seenAt = 0;
 function loadSeen() {
   if (document.hidden || Date.now() - seenAt < 600e3) return;
   seenAt = Date.now();
-  load("/api/seen")
-    .then((data) => bar.setSeen(data))
-    .catch(() => {});
+  // The visitor graph needs a /api/seen backend; static hosting has none.
 }
 function markSeen() {
   let timer = 0;
@@ -174,7 +172,6 @@ function markSeen() {
     timer = setTimeout(() => {
       if (document.hidden) return;
       document.removeEventListener("visibilitychange", arm);
-      navigator.sendBeacon?.("/api/seen");
     }, 1000);
   };
   document.addEventListener("visibilitychange", arm);
