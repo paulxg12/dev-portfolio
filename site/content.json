@@ -1,6 +1,6 @@
 {
  "owner": "paulxg12",
- "fetchedAt": "2026-11-26T12:51:36.342Z",
+ "fetchedAt": "2026-11-26T12:58:47.800Z",
  "about": {
   "repo": "paulxg12",
   "lines": [
@@ -233,49 +233,6 @@
    ]
   },
   {
-   "repo": "kathaos",
-   "url": "https://github.com/paulxg12/katha-os-mvp",
-   "description": "Voice-first commerce engine that turns an artisan speaking their own language into a marketplace listing plus an archived piece of cultural memory.",
-   "tag": "Applied AI · Voice",
-   "stars": 0,
-   "language": "TypeScript",
-   "pushed": "2026-08-18",
-   "forks": 0,
-   "watchers": 0,
-   "issues": 0,
-   "license": null,
-   "created": "2026-08-18",
-   "branch": "main",
-   "commits": 6,
-   "files": 52,
-   "counts": {},
-   "github": "https://github.com/paulxg12/katha-os-mvp",
-   "stack": [
-    "TypeScript",
-    "Speech",
-    "LLM Extraction",
-    "ONDC"
-   ],
-   "images": [],
-   "lines": [
-    "# KathaOS",
-    "",
-    "",
-    "### Voice-first commerce engine that turns an artisan speaking their own language into a marketplace listing plus an archived piece of cultural memory.",
-    "",
-    "Instead of forms and typing, artisans speak. KathaOS extracts two things",
-    "from one utterance: commerce data (title, category, materials, price,",
-    "summary) for an ONDC-ready marketplace listing, and heritage data (story,",
-    "significance, region) so oral cultural knowledge becomes a structured,",
-    "ownable digital asset. Hackathon MVP proving the barrier is digital fluency,",
-    "not willingness.",
-    "",
-    "Built with TypeScript · Speech · LLM Extraction · ONDC",
-    "",
-    "[Visit](https://github.com/paulxg12/katha-os-mvp)"
-   ]
-  },
-  {
    "repo": "aura-ops",
    "url": "https://github.com/paulxg12/aura-ops",
    "description": "Command-and-control dashboard for a real-time digital twin of the twin aero piston engines on the TAPAS-BH-201 UAV.",
@@ -482,90 +439,6 @@
     "Built with JavaScript · Chrome MV3 · LLM API · Diff UI",
     "",
     "[Visit](https://github.com/paulxg12/sushi)"
-   ]
-  },
-  {
-   "repo": "gilded-salon",
-   "url": "https://github.com/paulxg12/gilded-salon-app",
-   "description": "Booking app, admin portal and WhatsApp invoice integration for a salon — one codebase covering the customer, the staff and the invoice trail.",
-   "tag": "Full-stack · TypeScript",
-   "stars": 0,
-   "language": "TypeScript",
-   "pushed": "2026-05-12",
-   "forks": 0,
-   "watchers": 0,
-   "issues": 0,
-   "license": null,
-   "created": "2026-05-12",
-   "branch": "main",
-   "commits": 4,
-   "files": 57,
-   "counts": {},
-   "github": "https://github.com/paulxg12/gilded-salon-app",
-   "stack": [
-    "TypeScript",
-    "Firebase",
-    "Firestore",
-    "WhatsApp API"
-   ],
-   "images": [],
-   "lines": [
-    "# Gilded Salon",
-    "",
-    "",
-    "### Booking app, admin portal and WhatsApp invoice integration for a salon — one codebase covering the customer, the staff and the invoice trail.",
-    "",
-    "Three surfaces on shared Firebase data: a customer booking flow, a staff",
-    "admin portal for services and appointments, and WhatsApp invoice delivery so",
-    "the paperwork happens where the conversation already is. Firestore rules and",
-    "indexes are shipped with the app rather than bolted on.",
-    "",
-    "Built with TypeScript · Firebase · Firestore · WhatsApp API",
-    "",
-    "[Visit](https://github.com/paulxg12/gilded-salon-app)"
-   ]
-  },
-  {
-   "repo": "chelsea-man-spa",
-   "url": "https://github.com/paulxg12/chelsea-man-spa-mobile",
-   "description": "Mobile booking app plus admin dashboard for a Dubai Marina salon — Google sign-in, live Firestore bookings and a real-time revenue view.",
-   "tag": "Full-stack · Firebase",
-   "stars": 0,
-   "language": "JavaScript",
-   "pushed": "2026-05-21",
-   "forks": 2,
-   "watchers": 0,
-   "issues": 0,
-   "license": null,
-   "created": "2026-05-21",
-   "branch": "main",
-   "commits": 1,
-   "files": 22,
-   "counts": {},
-   "github": "https://github.com/paulxg12/chelsea-man-spa-mobile",
-   "stack": [
-    "JavaScript",
-    "Firebase Auth",
-    "Firestore",
-    "Firebase Hosting"
-   ],
-   "images": [],
-   "lines": [
-    "# Chelsea Man Spa",
-    "",
-    "",
-    "### Mobile booking app plus admin dashboard for a Dubai Marina salon — Google sign-in, live Firestore bookings and a real-time revenue view.",
-    "",
-    "A mobile-first booking experience for iOS Safari and Android Chrome, paired",
-    "with a desktop admin dashboard for bookings, services, stylists and add-ons.",
-    "Firebase Auth with a redirect flow, because popups fail in mobile Safari;",
-    "Firestore gives the dashboard live stats. Vanilla JS on both surfaces,",
-    "deployed straight to Firebase Hosting with no build step.",
-    "",
-    "Built with JavaScript · Firebase Auth · Firestore · Firebase Hosting",
-    "",
-    "[Visit](https://github.com/paulxg12/chelsea-man-spa-mobile)",
-    "[Admin dashboard](https://github.com/paulxg12/chelsea-man-spa-admin)"
    ]
   },
   {
