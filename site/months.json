@@ -1,0 +1,90 @@
+{
+ "from": "2026-01-01",
+ "to": "2026-11-26",
+ "fetchedAt": "2026-11-26T12:51:36.342Z",
+ "scope": "GitHub-attributed public commit contributions per repository and month",
+ "months": [
+  {
+   "month": "2026-01",
+   "top": []
+  },
+  {
+   "month": "2026-02",
+   "top": [
+    {
+     "repo": "paulxg12",
+     "owner": "paulxg12",
+     "commits": 4
+    }
+   ]
+  },
+  {
+   "month": "2026-03",
+   "top": []
+  },
+  {
+   "month": "2026-04",
+   "top": []
+  },
+  {
+   "month": "2026-05",
+   "top": [
+    {
+     "repo": "resume",
+     "owner": "paulxg12",
+     "commits": 2
+    },
+    {
+     "repo": "primetrade-assignment",
+     "owner": "paulxg12",
+     "commits": 2
+    },
+    {
+     "repo": "paulxg12",
+     "owner": "paulxg12",
+     "commits": 1
+    }
+   ]
+  },
+  {
+   "month": "2026-06",
+   "top": []
+  },
+  {
+   "month": "2026-07",
+   "top": []
+  },
+  {
+   "month": "2026-08",
+   "top": []
+  },
+  {
+   "month": "2026-09",
+   "top": []
+  },
+  {
+   "month": "2026-10",
+   "top": []
+  },
+  {
+   "month": "2026-11",
+   "top": [
+    {
+     "repo": "mindforecast",
+     "owner": "paulxg12",
+     "commits": 3
+    },
+    {
+     "repo": "paulxg12",
+     "owner": "paulxg12",
+     "commits": 1
+    },
+    {
+     "repo": "Oribi",
+     "owner": "samhoon000",
+     "commits": 1
+    }
+   ]
+  }
+ ]
+}

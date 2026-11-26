@@ -1,0 +1,384 @@
+{
+  "identity": {
+    "name": "Prince Raymond Paul",
+    "barTitle": "PRINCE RAYMOND PAUL",
+    "terminalUser": "prince",
+    "domain": "paulxg12.github.io",
+    "tagline": "machine learning, applied AI, systems.",
+    "github": "paulxg12",
+    "storagePrefix": "prince"
+  },
+  "about": {
+    "bio": "AI engineer building machine learning systems and the software around them — prevalence forecasting, ordinal comfort models, retrieval pipelines and quantitative research.",
+    "extra": "Bengaluru, India · B.Tech AI, Christ University"
+  },
+  "links": [
+    {
+      "label": "Email",
+      "url": "mailto:princeraymondpaul911@gmail.com"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/paulxg12"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://linkedin.com/in/prince-raymond-paul"
+    },
+    {
+      "label": "X / Twitter",
+      "url": "https://x.com/PrinceRaymondP4"
+    },
+    {
+      "label": "Resume",
+      "url": "https://github.com/paulxg12/resume"
+    },
+    {
+      "label": "Studio",
+      "url": "https://shiftlab.works"
+    }
+  ],
+  "work": [
+    {
+      "when": "2025 – present",
+      "title": "AI Engineer — Independent",
+      "org": "Shiftlab",
+      "where": "Bengaluru, India · Remote",
+      "desc": "Building ML systems end to end: mental-health prevalence forecasting from WHO/GBD data, ordinal thermal-comfort models on ASHRAE field surveys, RAG support pipelines and quant research tooling.",
+      "url": "https://shiftlab.works"
+    },
+    {
+      "when": "2025 – present",
+      "title": "Open Source Contributor",
+      "org": "LangChain · pydantic · llama_index · Open WebUI · AutoGen",
+      "where": "Open source",
+      "desc": "37 pull requests across 20+ AI repositories — retrieval and text-splitter correctness, cache serialisation, vector-store and provider fixes, dependency CVE floors.",
+      "url": "https://github.com/paulxg12"
+    },
+    {
+      "when": "2024 – present",
+      "title": "Founder",
+      "org": "Content Agency",
+      "where": "Bengaluru, India",
+      "desc": "Ran end-to-end delivery for client digital products — discovery, design, build and deployment — alongside the engineering work.",
+      "url": ""
+    },
+    {
+      "when": "2025 – 2028",
+      "title": "B.Tech, Artificial Intelligence",
+      "org": "Christ University",
+      "where": "Bangalore, India",
+      "desc": "IEEE, Incubation and Game Development. Concurrent BBA in Business Administration at University of the People.",
+      "url": ""
+    }
+  ],
+  "projects": [
+    {
+      "name": "MindForecast",
+      "tag": "Machine Learning · Forecasting",
+      "desc": "Forecasting global mental-health prevalence to 2030 from WHO/GBD country-year data — the ridge model beats a persistence baseline by 14% MAE.",
+      "long": "Trained across 205 countries × 5 disorders × 30 years of WHO Global Burden of Disease statistics. The repo carries two studies: MindForecast, which asks whether mental-health prevalence keeps rising to 2030, and SkyClass, which classifies galaxies, stars and quasars while measuring how much redshift leaks into the label. Reproducible pipeline with CI, held-out validation and error breakdowns by region and disorder.",
+      "githubRepo": "paulxg12/mindforecast",
+      "shots": [],
+      "stack": [
+        "Python",
+        "scikit-learn",
+        "pandas",
+        "WHO GBD",
+        "GitHub Actions"
+      ],
+      "url": "https://github.com/paulxg12/mindforecast"
+    },
+    {
+      "name": "Thermal Comfort ML",
+      "tag": "Machine Learning · Ordinal Regression",
+      "desc": "Ordinal models for ASHRAE thermal-sensation votes across 107,583 field-survey responses, where predicting 'slightly cool' should not cost the same as predicting 'hot'.",
+      "long": "Built on the ASHRAE Global Thermal Comfort Database II — 65 published studies and 107,583 responses. The standard baseline treats the seven-point sensation scale as unordered classes, so a one-step error costs exactly as much as a three-step one. This study fixes that with ordinal-aware objectives and then measures whether the fix actually helped, against a frozen reproducible baseline.",
+      "githubRepo": "paulxg12/thermal-comfort-ml",
+      "shots": [],
+      "stack": [
+        "Python",
+        "scikit-learn",
+        "statsmodels",
+        "pandas"
+      ],
+      "url": "https://github.com/paulxg12/thermal-comfort-ml"
+    },
+    {
+      "name": "Replybase",
+      "tag": "Applied AI · RAG",
+      "desc": "AI customer-support chatbot for Shopify merchants: ingests 12 months of Gorgias tickets, builds a retrieval pipeline, and re-crawls weekly to keep answers current.",
+      "long": "One-click Shopify OAuth install, then the service reads a year of resolved support tickets and builds a RAG knowledge base in the merchant's own voice. The storefront widget answers 'where is my order?' through the Shopify Orders API, escalates low-confidence answers to humans, and refreshes itself with a weekly site crawl plus new ticket ingestion.",
+      "githubRepo": "paulxg12/replybase-",
+      "shots": [],
+      "stack": [
+        "TypeScript",
+        "RAG",
+        "Shopify API",
+        "Gorgias",
+        "Vector Search"
+      ],
+      "url": "https://github.com/paulxg12/replybase-"
+    },
+    {
+      "name": "Regime-Aware Rotation",
+      "tag": "Quant Research · ML",
+      "desc": "Monthly long-short US industry rotation with a macro regime overlay, factor risk diagnostics and walk-forward out-of-sample validation.",
+      "long": "A production-style research stack rather than a backtest script: a CLI fetches data, runs the monthly rotation, then walk-forward validates it and emits a report. Exposure scales with the detected macro regime, factor risk is diagnosed rather than assumed away, and the whole pipeline runs on free data — no paid APIs and no black boxes.",
+      "githubRepo": "paulxg12/regime-aware-rotation",
+      "shots": [],
+      "stack": [
+        "Python",
+        "pandas",
+        "Walk-forward",
+        "Factor Models"
+      ],
+      "url": "https://github.com/paulxg12/regime-aware-rotation"
+    },
+    {
+      "name": "Fear & Greed vs Hyperliquid",
+      "tag": "Data Science · Quant",
+      "desc": "Does market sentiment predict trader performance? A quant data pipeline joining the BTC Fear & Greed index to Hyperliquid trader results.",
+      "long": "Built as a data-science assignment: pull Hyperliquid trader activity, join it against the daily BTC Fear & Greed index, then segment traders into cohorts to test whether performance actually tracks sentiment regimes. The work is in the joins, the stationarity checks and being honest about what a correlation of this size can support.",
+      "githubRepo": "paulxg12/primetrade-assignment",
+      "shots": [],
+      "stack": [
+        "Python",
+        "pandas",
+        "Hyperliquid API",
+        "Statistics"
+      ],
+      "url": "https://github.com/paulxg12/primetrade-assignment"
+    },
+    {
+      "name": "KathaOS",
+      "tag": "Applied AI · Voice",
+      "desc": "Voice-first commerce engine that turns an artisan speaking their own language into a marketplace listing plus an archived piece of cultural memory.",
+      "long": "Instead of forms and typing, artisans speak. KathaOS extracts two things from one utterance: commerce data (title, category, materials, price, summary) for an ONDC-ready marketplace listing, and heritage data (story, significance, region) so oral cultural knowledge becomes a structured, ownable digital asset. Hackathon MVP proving the barrier is digital fluency, not willingness.",
+      "githubRepo": "paulxg12/katha-os-mvp",
+      "shots": [],
+      "stack": [
+        "TypeScript",
+        "Speech",
+        "LLM Extraction",
+        "ONDC"
+      ],
+      "url": "https://github.com/paulxg12/katha-os-mvp"
+    },
+    {
+      "name": "Aura Ops",
+      "tag": "Realtime Systems · TypeScript",
+      "desc": "Command-and-control dashboard for a real-time digital twin of the twin aero piston engines on the TAPAS-BH-201 UAV.",
+      "long": "Built for the DRDO Smart India Hackathon challenge SIH26054: a dark, high-density ground-control-station interface for monitoring a simulated twin-engine UAV platform. Sub-second streaming charts for cylinder head temperature, exhaust gas temperature, RPM and manifold pressure, a global reliability risk gauge, alert states and an emergency abort path — laid out so an operator reads the aircraft before reading the numbers.",
+      "githubRepo": "paulxg12/aura-ops",
+      "shots": [],
+      "stack": [
+        "TypeScript",
+        "React",
+        "Recharts",
+        "Tailwind CSS"
+      ],
+      "url": "https://github.com/paulxg12/aura-ops"
+    },
+    {
+      "name": "Radio Globe",
+      "tag": "3D Interfaces · React",
+      "desc": "A Spotify-style player for hundreds of live radio stations, browsed on an interactive 3D globe instead of a list.",
+      "long": "Click any station dot on the globe and audio starts — no account, no playlist to build. React and Three.js with Globe.gl handle the globe, stream sources are curated per city, and the player chrome borrows Spotify's restraint so the map stays the hero.",
+      "githubRepo": "paulxg12/radio-globe",
+      "shots": [],
+      "stack": [
+        "React",
+        "Three.js",
+        "Globe.gl",
+        "Vite"
+      ],
+      "url": "https://github.com/paulxg12/radio-globe"
+    },
+    {
+      "name": "Paperleaf",
+      "tag": "Product · Vanilla JS",
+      "desc": "A quiet, e-ink style PDF reader that runs entirely in the browser — files live in IndexedDB, with no account and no server.",
+      "long": "Upload a PDF and read it on a warm, low-contrast surface designed for long sessions rather than a document viewer's toolbar. Everything stays local in IndexedDB, bookmarks persist, and there is no build step — just static files and a vendored pdf.js, which is what makes the no-server promise cheap to keep.",
+      "githubRepo": "paulxg12/paperleaf",
+      "shots": [],
+      "stack": [
+        "JavaScript",
+        "pdf.js",
+        "IndexedDB",
+        "CSS"
+      ],
+      "url": "https://paulxg12.github.io/paperleaf/"
+    },
+    {
+      "name": "Quantum Lab Buddy",
+      "tag": "Interactive Learning · React",
+      "desc": "An interactive quantum-computing lab: drag-and-drop circuit building with live qubit state, Bloch spheres and probability readouts.",
+      "long": "Learn quantum computing by touching it. Assemble gates into a circuit, watch the state vector and probabilities update in real time, and inspect individual qubits on a Bloch sphere. Built-in tutorials walk from superposition up through the standard algorithms.",
+      "githubRepo": "paulxg12/quantum-lab-buddy",
+      "shots": [],
+      "stack": [
+        "React",
+        "TypeScript",
+        "Vite",
+        "Quantum Simulation"
+      ],
+      "url": "https://quantum-lab-buddy.vercel.app"
+    },
+    {
+      "name": "Sushi",
+      "tag": "AI Tooling · Chrome Extension",
+      "desc": "Select text anywhere on the web, hit a shortcut, and get a tighter AI rewrite with a before/after diff and an estimate of the tokens saved.",
+      "long": "A Manifest V3 extension that behaves like a proofreader for concision rather than grammar: keyboard shortcut, right-click menu, or auto-beautify on paste, then a diff you accept or reject. Streaming responses, four tone presets, and text that is never stored — only anonymous usage counts kept locally.",
+      "githubRepo": "paulxg12/sushi",
+      "shots": [],
+      "stack": [
+        "JavaScript",
+        "Chrome MV3",
+        "LLM API",
+        "Diff UI"
+      ],
+      "url": "https://github.com/paulxg12/sushi"
+    },
+    {
+      "name": "Gilded Salon",
+      "tag": "Full-stack · TypeScript",
+      "desc": "Booking app, admin portal and WhatsApp invoice integration for a salon — one codebase covering the customer, the staff and the invoice trail.",
+      "long": "Three surfaces on shared Firebase data: a customer booking flow, a staff admin portal for services and appointments, and WhatsApp invoice delivery so the paperwork happens where the conversation already is. Firestore rules and indexes are shipped with the app rather than bolted on.",
+      "githubRepo": "paulxg12/gilded-salon-app",
+      "shots": [],
+      "stack": [
+        "TypeScript",
+        "Firebase",
+        "Firestore",
+        "WhatsApp API"
+      ],
+      "url": "https://github.com/paulxg12/gilded-salon-app"
+    },
+    {
+      "name": "Chelsea Man Spa",
+      "tag": "Full-stack · Firebase",
+      "desc": "Mobile booking app plus admin dashboard for a Dubai Marina salon — Google sign-in, live Firestore bookings and a real-time revenue view.",
+      "long": "A mobile-first booking experience for iOS Safari and Android Chrome, paired with a desktop admin dashboard for bookings, services, stylists and add-ons. Firebase Auth with a redirect flow, because popups fail in mobile Safari; Firestore gives the dashboard live stats. Vanilla JS on both surfaces, deployed straight to Firebase Hosting with no build step.",
+      "githubRepo": "paulxg12/chelsea-man-spa-mobile",
+      "shots": [],
+      "stack": [
+        "JavaScript",
+        "Firebase Auth",
+        "Firestore",
+        "Firebase Hosting"
+      ],
+      "url": "https://github.com/paulxg12/chelsea-man-spa-mobile",
+      "links": [
+        {
+          "label": "Admin dashboard",
+          "url": "https://github.com/paulxg12/chelsea-man-spa-admin"
+        }
+      ]
+    },
+    {
+      "name": "TARS × EVA",
+      "tag": "Applied AI · Companion",
+      "desc": "An AI companion with TARS's deadpan personality and EVA-style animated eyes, built in a single page.",
+      "long": "A character study more than a chatbot: the eye rendering is the interface, and the knowledge layer is kept separate so the personality can be tuned without touching the visuals. The earlier iterations (tars-x-eva, tars-x-eva-v2) are still in the history.",
+      "githubRepo": "paulxg12/tars-eva-final",
+      "shots": [],
+      "stack": [
+        "HTML",
+        "JavaScript",
+        "CSS Animation",
+        "LLM"
+      ],
+      "url": "https://github.com/paulxg12/tars-eva-final"
+    },
+    {
+      "name": "Shiftlab",
+      "tag": "Studio · Static Site",
+      "desc": "The studio site for my independent practice — websites, business tools and practical AI for small businesses.",
+      "long": "Static HTML, CSS and a small progressive-enhancement script, with hash navigation that degrades to a normal document when JavaScript is off. Deployed from the repo root to GitHub Pages behind a custom domain, with the CNAME preserved through updates.",
+      "githubRepo": "paulxg12/shift-lab-landing",
+      "shots": [],
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "GitHub Pages"
+      ],
+      "url": "https://shiftlab.works"
+    },
+    {
+      "name": "Sushi Skill",
+      "tag": "AI Tooling · Prompt Design",
+      "desc": "A diagnostic skill that catches the eight most common failure modes in Gemini architectural image prompts before a single credit is spent.",
+      "long": "Architecture students burn image-generation credits on vague prompts — unspecific camera angles, unnamed materials, unstated exclusions. Sushi replaces keyword lists with narrated scenes and a structured SHARPEN-Arch diagnostic, so the render lands on the first try.",
+      "githubRepo": "paulxg12/sushi-skill",
+      "more": true,
+      "shots": [],
+      "stack": [
+        "Prompt Design",
+        "Gemini",
+        "Markdown"
+      ],
+      "url": "https://github.com/paulxg12/sushi-skill"
+    },
+    {
+      "name": "Mood Hug Cam",
+      "tag": "Experiment · React",
+      "desc": "Camera-driven mood experiment built with a React and Tailwind starter.",
+      "long": "A short experiment in reading mood from a webcam feed and responding in the interface. Component-driven React with the standard Tailwind and shadcn setup.",
+      "githubRepo": "paulxg12/mood-hug-cam",
+      "more": true,
+      "shots": [],
+      "stack": [
+        "TypeScript",
+        "React",
+        "Tailwind CSS"
+      ],
+      "url": "https://github.com/paulxg12/mood-hug-cam"
+    },
+    {
+      "name": "Love Countdown",
+      "tag": "Experiment · React",
+      "desc": "A small countdown app — the kind of thing that exists because someone asked for it.",
+      "long": "A tiny React app, kept mainly as a reminder that not every useful build needs a backend.",
+      "githubRepo": "paulxg12/love-countdown",
+      "more": true,
+      "shots": [],
+      "stack": [
+        "TypeScript",
+        "React",
+        "Tailwind CSS"
+      ],
+      "url": "https://github.com/paulxg12/love-countdown"
+    }
+  ],
+  "talks": [],
+  "wallRepos": [
+    [
+      "paulxg12/mindforecast",
+      2
+    ],
+    [
+      "paulxg12/thermal-comfort-ml",
+      2
+    ],
+    [
+      "paulxg12/regime-aware-rotation",
+      2
+    ],
+    [
+      "paulxg12/replybase-",
+      1
+    ]
+  ],
+  "siteStack": [
+    {
+      "name": "Vanilla JS",
+      "via": "zero-build frontend"
+    },
+    {
+      "name": "Canvas 2D",
+      "via": "intro + contribution ink"
+    }
+  ]
+}
